@@ -2,3 +2,5 @@ streamlit
 anthropic
 json
 datetime
+pandas
+pytorch
